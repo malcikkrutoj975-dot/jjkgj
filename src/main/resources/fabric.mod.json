@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "jjk",
+  "version": "1.0.0",
+  "name": "JJK: Gojo vs Sukuna",
+  "description": "Мод в стиле Магической битвы: Годжо Сатору и Рёмэн Сукуна.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.jjk.Jjk"],
+    "client": ["com.example.jjk.JjkClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
